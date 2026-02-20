@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "800378178682",
+    "project_id": "profile-setup-firebase-demo",
+    "storage_bucket": "profile-setup-firebase-demo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:800378178682:android:50032f18b255d53bcf7fc3",
+        "android_client_info": {
+          "package_name": "com.example.profile_creation_app_riverpod"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtUiqNM0cfvV7bz5RU-6HGVxdegJlx5Io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
